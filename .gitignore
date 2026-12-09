@@ -1,3 +1,4 @@
 ﻿dist/
 *.exe
+!assets/Spicetify/spicetify.exe
 
