@@ -1,0 +1,17 @@
+/* SpotTheSpot colors for Spotify's official QR and sign-in screen. */
+html.encore-dark-theme,
+html.encore-dark-theme body {
+  background-color: #02050b;
+  --background-base: #02050b;
+  --background-highlight: #0a1330;
+  --text-subdued: #9db2e4;
+  --text-bright-accent: #9db2e4;
+  --essential-bright-accent: #2759f5;
+}
+
+html.encore-dark-theme .encore-bright-accent-set {
+  --background-base: #2759f5;
+  --background-highlight: #3465fc;
+  --background-press: #0d1c52;
+  --text-base: #fff;
+}
